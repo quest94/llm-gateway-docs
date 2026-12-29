@@ -1,7 +1,5 @@
 # Provider 分类器路由实现计划
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
-
 **Goal:** 分类器请求（beta 头 `dangerous-tool-use-2026-09-03` + body `safeguards` 成对）在目标 provider `supports_classifier: false` 且配置了兜底时改写 model 转发兜底目标；`@cf/*` 与裸 `claude-*` 收编为统一 provider。
 
 **Architecture:** providers.json 扩展 `type` / `model_match` / `supports_classifier` / `envVar` 与顶层 `classifier.fallback`；router 的 `routeToProvider` 增加模型解析（前缀切分 → model_match 兜底）、分类器检测与改写、Workers AI 分支；anthropic/openai 入口去掉特判统一走路由。
