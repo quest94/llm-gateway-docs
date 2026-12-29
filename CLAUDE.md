@@ -1,4 +1,4 @@
-# docs/ 组织约定
+# 文档组织约定
 
 本目录存放多 Provider 的 OpenAI / Anthropic Messages 兼容网关项目（llm-gateway）的设计文档与实现规划，实现代码在 [llm-gateway](https://github.com/quest94/llm-gateway) 仓库。
 
@@ -40,7 +40,7 @@ CLAUDE.md / README.md   文档组织约定（本文件与 README）
 - README 不含本地项目路径概念：README 面向人描述项目自身，不写本地路径标注（如「`code/`」）；通用工作流步骤（「先进入项目目录」）可以保留。
 - 引用风格按受众分：README.md 引用仓库用 GitHub 地址（面向人、可点击）；本 CLAUDE.md 引用仓库用本地相对目录（`../code/`，面向本地 agent 直接导航）。
 
-## 与 code/ 的协作
+## 与 ../code/ 的协作
 
 本目录是多 Provider 的 OpenAI / Anthropic Messages 兼容网关项目（llm-gateway）的设计文档仓库，实现代码在 llm-gateway 仓库（本地工作区 `../code/`；Cloudflare Worker，按五层组织 src/）：
 
