@@ -1,6 +1,6 @@
-# docs/
+# llm-gateway-docs
 
-Workers AI 网关项目的设计文档与实现规划，实现代码在 [llm-gateway](https://github.com/quest94/llm-gateway) 仓库。
+多 Provider 的 OpenAI / Anthropic Messages 兼容网关项目的设计文档与实现规划，实现代码在 [llm-gateway](https://github.com/quest94/llm-gateway) 仓库。
 
 ## 文档组织
 
@@ -28,7 +28,7 @@ Workers AI 网关项目的设计文档与实现规划，实现代码在 [llm-gat
 
 ## 与 llm-gateway 仓库的协作
 
-本目录只存放设计文档，实现代码在 [llm-gateway](https://github.com/quest94/llm-gateway) 仓库（Cloudflare Worker 网关）：
+本目录只存放设计文档，实现代码在 [llm-gateway](https://github.com/quest94/llm-gateway) 仓库：
 
 - 设计落地以代码为准：docs 记录「为什么做、怎么做」的决策，实现细节（模块签名、导出、错误格式）以 llm-gateway 仓库代码为准，发现不一致时修订本文档对应设计文档。
 - 新特性先在本文档目录按特性聚类补产品设计 / 技术设计 / 实现规划，再动 llm-gateway 仓库（[GitHub](https://github.com/quest94/llm-gateway)）的代码；纯实现层改动（重构、bug 修复）不必先写文档。
