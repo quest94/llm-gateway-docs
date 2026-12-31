@@ -45,5 +45,5 @@ CLAUDE.md / README.md   文档组织约定（本文件与 README）
 本目录是多 Provider 的 OpenAI / Anthropic Messages 兼容网关项目（llm-gateway）的设计文档仓库，实现代码在 llm-gateway 仓库（本地工作区 `../code/`；Cloudflare Worker，按五层组织 src/）：
 
 - 本文档记录「为什么做、怎么做」的决策；模块签名、行为实现以 llm-gateway 仓库代码为准，文档与代码不一致时同步修订。
-- 新特性先在此目录按特性聚类补文档（产品设计 / 技术设计 / 实现规划），再动 llm-gateway 仓库（`../code/`）代码；纯实现层改动不必先写文档。
+- 新特性先在此目录按特性聚类写文档（产品设计 / 技术设计 / 实现规划），再动 llm-gateway 仓库（`../code/`）代码；纯实现层改动不必先写文档。
 - llm-gateway 是代码仓库（remote `origin/main`），本目录是独立 git 仓库——两个仓库分别提交，文档与代码的提交互不影响。
